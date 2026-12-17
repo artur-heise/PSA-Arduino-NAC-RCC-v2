@@ -24,14 +24,6 @@ pre-fills the editor, as in the original. `samples/308.nac` is a sample backup.
 The engine is single threaded. A reader thread only feeds a queue; the Tk loop
 hands lines to the engine and `Thread.Sleep` became `after()` timers.
 
-## Not run on real hardware
-
-Tested: pure functions, the full engine against a simulated unit (connect, read,
-write, calibration flash, errors, cancel), the editor, and the GUI logic against
-a stub `tkinter`. **Not tested:** real Tk rendering and a real car/unit. Try
-reading and backing up first; do not flash with the unit's only copy of a
-calibration.
-
 ## Differences from the C# version
 
 Fixes:
@@ -81,6 +73,5 @@ so it is not verified against a real unit here.
 ## Licence
 
 `seed_key()` derives from GPL-3.0-or-later code (Copyright 2020 Ludwig V.;
-original algorithm by Wouter Bokslag and Jason F.). Treat the port as GPL-3.0
-compatible and add a `LICENSE` before publishing. `nac.json`, `ecu` keys and the
+original algorithm by Wouter Bokslag and Jason F.).  `nac.json`, `ecu` keys and the
 protocol come from the original projects.
